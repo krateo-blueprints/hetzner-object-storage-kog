@@ -16,10 +16,10 @@ keywords:
   - s3
   - hetzner
   - kog
-home: https://github.com/krateoplatformops/oasgen-provider
-icon: https://raw.githubusercontent.com/krateoplatformops/krateo/main/docs/media/logo.svg
+home: https://github.com/krateo-platformops/oasgen-provider
+icon: https://raw.githubusercontent.com/krateo-platformops/.github/f3ec1b9a1b91c76c58a4957a17c19a72c1e852f1/brand/logo.svg
 sources:
-  - https://github.com/krateoplatformops/oasgen-provider
+  - https://github.com/krateo-platformops/oasgen-provider
 maintainers: []
 annotations:
   krateo.io/category: storage
